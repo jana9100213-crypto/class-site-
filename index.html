@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>فصل 2/1</title>
+
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    background:#0f0f0f;
+    color:white;
+    direction:rtl;
+}
+
+header{
+    text-align:center;
+    padding:20px;
+    background:black;
+    color:gold;
+}
+
+#clock{
+    font-size:14px;
+    color:#ccc;
+}
+
+.designer{
+    text-align:center;
+    color:gold;
+    margin:10px;
+    font-weight:bold;
+    text-shadow:0 0 5px rgba(255,215,0,0.3);
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    background:#111;
+}
+nav button{
+    background:none;
+    border:none;
+    color:white;
+    padding:12px;
+    cursor:pointer;
+}
+nav button:hover{
+    background:gold;
+    color:black;
+}
+
+section{display:none;padding:20px;}
+.active{display:block;}
+
+.card{
+    background:#1a1a1a;
+    padding:15px;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    border:1px solid #444;
+    padding:8px;
+    text-align:center;
+}
+th{
+    background:gold;
+    color:black;
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    background:#2a2a2a;
+    padding:8px;
+    margin:5px 0;
+    border-radius:5px;
+}
+.done{
+    text-decoration:line-through;
+    color:gray;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🎓 فصل 2/1
+<div id="clock"></div>
+</header>
+
+<div class="designer">👑 جنا سيد عثمان 👑</div>
+
+<nav>
+<button onclick="showPage('home')">الرئيسية</button>
+<button onclick="showPage('students')">الطلبة</button>
+<button onclick="showPage('schedule')">الجدول</button>
+<button onclick="showPage('tasks')">المهام</button>
+<button onclick="showPage('attendance')">الحضور</button>
+</nav>
+
+<!-- الرئيسية -->
+<section id="home" class="active">
+<div class="card">
+<h2>👋 أهلاً</h2>
+<p>موقع منظم لفصل 2/1</p>
+</div>
+</section>
+
+<!-- الطلبة -->
+<section id="students">
+<div class="card">
+<h2>👨‍🎓 الطلبة</h2>
+<table>
+<tr><th>م</th><th>الاسم</th></tr>
+<tr><td>1</td><td>أحمد محمد حماد معوض</td></tr>
+<tr><td>2</td><td>أحمد محمد عبدالرحمن صبره</td></tr>
+<tr><td>3</td><td>أحمد محمد عبد العزيز</td></tr>
+<tr><td>4</td><td>احمد محمد محمود محمد</td></tr>
+<tr><td>5</td><td>احمد هانى شاكر عبدالجابر</td></tr>
+<tr><td>6</td><td>ادم كامل كمال كامل</td></tr>
+<tr><td>7</td><td>ادهم عبدالسلام ناجى</td></tr>
+<tr><td>8</td><td>ادهم محمد شفعى مغاورى</td></tr>
+<tr><td>9</td><td>اسامه محمد على سيد</td></tr>
+<tr><td>10</td><td>اسلام عبدالله سيد عبدالستار</td></tr>
+<tr><td>11</td><td>الحسن رمضان حسن فؤاد</td></tr>
+<tr><td>12</td><td>الزيدى وائل هاشم هلال</td></tr>
+<tr><td>13</td><td>االفاروق خيرى ابراهيم </td></tr>
+<tr><td>14</td><td>امير سعيد محمد محمود</td></tr>
+<tr><td>15</td><td>امين احمد امين شحاته</td></tr>
+<tr><td>16</td><td>بسنت مكرم ثابت</td></tr>
+<tr><td>17</td><td>بسنت نزيه مرعى</td></tr>
+<tr><td>18</td><td>تسنيم عبدالعزيز محمد</td></tr>
+<tr><td>19</td><td>تسنيم مصطفى ذارع</td></tr>
+<tr><td>20</td><td>تقوى هاشم باهى</td></tr>
+<tr><td>21</td><td>جاسمين وليد صلاح</td></tr>
+<tr><td>22</td><td>جانا مكرم وديع</td></tr>
+<tr><td>23</td><td>جميله صابر فضل</td></tr>
+<tr><td>24</td><td>جنا جمال عيد سيف</td></tr>
+<tr><td>25</td><td>جنا رضا محمد</td></tr>
+<tr><td>26</td><td>جنا سيد عثمان أحمد</td></tr>
+<tr><td>27</td><td>جنى أحمد ممدوح</td></tr>
+<tr><td>28</td><td>جنى أشرف غريب</td></tr>
+<tr><td>29</td><td>جنى سيد زكريا</td></tr>
+<tr><td>30</td><td>جنى مجدى هاشم</td></tr>
+<tr><td>31</td><td>جنى محمد حسين</td></tr>
+<tr><td>32</td><td>جنى محمد رزق</td></tr>
+<tr><td>33</td><td>جنى محمد عبده</td></tr>
+<tr><td>34</td><td>جنى نصار سالم</td></tr>
+<tr><td>35</td><td>جوليا هانى ابراهيم</td></tr>
+<tr><td>36</td><td>جومانا طارق عبدالرحيم</td></tr>
+<tr><td>37</td><td>جومانا محمد يحى</td></tr>
+<tr><td>38</td><td>جيهان حسين عويس</td></tr>
+<tr><td>39</td><td>حبيبه راضى فريد</td></tr>
+<tr><td>40</td><td>حبيبه عصمت عبد الحميد</td></tr>
+<tr><td>41</td><td>حبيبه محمود شيبوب</td></tr>
+<tr><td>42</td><td>حنان عادل محمد</td></tr>
+<tr><td>43</td><td>حنين عاطف سيد</td></tr>
+<tr><td>44</td><td>خلود عبدالواحد سعيد</td></tr>
+</table>
+</div>
+</section>
+
+<!-- الجدول -->
+<section id="schedule">
+<div class="card">
+<h2>📚 جدول الحصص</h2>
+<table>
+<tr><th>اليوم</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+<tr><td>الأحد</td><td>رياضة</td><td>تاريخ</td><td>برمجة</td><td>علوم متكامله</td></tr>
+<tr><td>الإثنين</td><td>علوم متكامله</td><td>فرنساوي</td><td>نشاط تربوى</td><td>إنجليزي</td></tr>
+<tr><td>الثلاثاء</td><td>انجليزى</td><td>علوم</td><td>فلسفه</td><td>دين</td></tr>
+<tr><td>الأربعاء</td><td>تاريخ</td><td>برمجه</td><td>عربى</td><td>رياضه</td></tr>
+<tr><td>الخميس</td><td>العاب</td><td>انجليزى</td><td>فلسفه</td><td>عربى</td></tr>
+</table>
+</div>
+</section>
+
+<!-- المهام -->
+<section id="tasks">
+<div class="card">
+<h2>📋 المهام</h2>
+
+<input id="taskInput" placeholder="اكتب مهمة">
+<button onclick="addTask()">إضافة</button>
+
+<div id="tasksList"></div>
+
+</div>
+</section>
+
+<!-- الحضور -->
+<section id="attendance">
+<div class="card">
+<h2>📊 الحضور والغياب</h2>
+
+<input type="date" id="dateInput">
+
+<table id="attendanceTable"></table>
+
+<button onclick="saveAttendance()">💾 حفظ اليوم</button>
+
+</div>
+</section>
+
+<script>
+
+/* تنقل */
+function showPage(id){
+document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+}
+
+/* الساعة */
+function updateClock(){
+document.getElementById("clock").innerText=new Date().toLocaleTimeString();
+}
+setInterval(updateClock,1000);
+
+/* المهام */
+function addTask(){
+let val=document.getElementById("taskInput").value;
+if(val==="") return;
+
+let tasks=JSON.parse(localStorage.getItem("tasks")||"[]");
+tasks.push({text:val,done:false});
+localStorage.setItem("tasks",JSON.stringify(tasks));
+
+document.getElementById("taskInput").value="";
+renderTasks();
+}
+
+function renderTasks(){
+let list=document.getElementById("tasksList");
+list.innerHTML="";
+
+let tasks=JSON.parse(localStorage.getItem("tasks")||"[]");
+
+tasks.forEach((t,i)=>{
+let div=document.createElement("div");
+div.className="task"+(t.done?" done":"");
+
+div.innerHTML=`
+<span>${t.text}</span>
+<button onclick="toggleDone(${i})">✔️</button>
+`;
+
+list.appendChild(div);
+});
+}
+
+function toggleDone(i){
+let tasks=JSON.parse(localStorage.getItem("tasks"));
+tasks[i].done=!tasks[i].done;
+localStorage.setItem("tasks",JSON.stringify(tasks));
+renderTasks();
+}
+
+renderTasks();
+
+/* الحضور */
+let students=[
+"أحمد محمد حماد معوض",
+"أحمد محمد عبدالرحمن صبره",
+"أحمد محمد عبد العزيز",
+"احمد محمد محمود محمد",
+"احمد هانى شاكر عبدالجابر",
+"ادم كامل كمال كامل",
+"ادهم عبدالسلام ناجى",
+"ادهم محمد شفعى مغاورى",
+"اسامه محمد على سيد",
+"اسلام عبدالله سيد عبدالستار",
+"الحسن رمضان حسن فؤاد",
+"الزيدى وائل هاشم هلال",
+"االفاروق خيرى ابراهيم",
+"امير سعيد محمد محمود",
+"امين احمد امين شحاته",
+"بسنت مكرم ثابت",
+"بسنت نزيه مرعى",
+"تسنيم عبدالعزيز محمد",
+"تسنيم مصطفى ذارع",
+"تقوى هاشم باهى",
+"جاسمين وليد صلاح",
+"جانا مكرم وديع",
+"جميله صابر فضل",
+"جنا جمال عيد سيف",
+"جنا رضا محمد",
+"جنا سيد عثمان أحمد",
+"جنى أحمد ممدوح",
+"جنى أشرف غريب",
+"جنى سيد زكريا",
+"جنى مجدى هاشم",
+"جنى محمد حسين",
+"جنى محمد رزق",
+"جنى محمد عبده",
+"جنى نصار سالم",
+"جوليا هانى ابراهيم",
+"جومانا طارق عبدالرحيم",
+"جومانا محمد يحى",
+"جيهان حسين عويس",
+"حبيبه راضى فريد",
+  "حبيبه عصمت عبد الحميد",
+  "حبيبه راضى فريد",
+"حنين عادل محمد",
+"حنين عاطف سيد",
+"خلود عبدالواحد سعيد"
+];
+  
+function loadAttendance(){
+let table=document.getElementById("attendanceTable");
+
+table.innerHTML=`
+<tr>
+<th>الاسم</th>
+<th>حضور</th>
+<th>غياب</th>
+<th>عدد الحضور</th>
+<th>عدد الغياب</th>
+</tr>
+`;
+
+students.forEach((name,i)=>{
+let tr=document.createElement("tr");
+
+tr.innerHTML=`
+<td>${name}</td>
+<td><input type="radio" name="s${i}" value="present"></td>
+<td><input type="radio" name="s${i}" value="absent"></td>
+<td id="p${i}">0</td>
+<td id="a${i}">0</td>
+`;
+
+table.appendChild(tr);
+});
+
+updateCounts();
+}
+
+function saveAttendance(){
+let date=document.getElementById("dateInput").value;
+if(date==="") return alert("اختاري التاريخ");
+
+let data={};
+
+students.forEach((name,i)=>{
+let val=document.querySelector(`input[name="s${i}"]:checked`);
+if(val){
+data[name]=val.value;
+}
+});
+
+localStorage.setItem("day_"+date,JSON.stringify(data));
+
+updateCounts();
+
+alert("تم الحفظ ✅");
+}
+
+function updateCounts(){
+students.forEach((name,i)=>{
+let present=0;
+let absent=0;
+
+for(let key in localStorage){
+if(key.startsWith("day_")){
+let day=JSON.parse(localStorage.getItem(key));
+
+if(day[name]==="present") present++;
+if(day[name]==="absent") absent++;
+}
+}
+
+document.getElementById("p"+i).innerText=present;
+document.getElementById("a"+i).innerText=absent;
+});
+}
+
+loadAttendance();
+
+</script>
+
+</body>
+</html>
